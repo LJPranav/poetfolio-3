@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1 class="logo">My Portfolio</h1>
+
+        <button class="themeToggle" onclick="toggleTheme()">🌓</button>
+    </nav>
+
+    <section class="hero" id="hero">
+        <!-- Animated Gradient Circle (Replaced Placeholder) -->
+        <label class="profile-wrapper">
+            <input type="file" id="profileUpload" accept="image/*" onchange="uploadProfilePicture()">
+            <div class="animated-circle" id="profileCircle"></div>
+        </label>
+
+        <div class="hero-text">
+            <h2>Hello, I'm <span class="highlight">Pranav</span></h2>
+            <textarea id="aboutMe" placeholder="Write something about yourself..."></textarea>
+            <button onclick="saveAboutMe()" class="btn">Save Info</button>
+        </div>
+    </section>
+
+    <section class="upload-section" id="upload">
+        <h2>Upload Your Essays</h2>
+
+        <input type="text" id="essayTitle" placeholder="Essay Title">
+        <textarea id="essayDescription" placeholder="Write a short description..."></textarea>
+        <input type="file" id="essayFile">
+
+        <button onclick="uploadEssay()" class="btn upload-btn">Upload Essay</button>
+    </section>
+
+    <section class="essays-section" id="essays">
+        <h2>Your Uploaded Essays</h2>
+        <div id="essaysList" class="essays-list"></div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
